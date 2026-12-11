@@ -1,0 +1,8 @@
+Метрика,Teacher (BERT-base),Student (DistilBERT),Ускорение
+Параметры (M),109.48,66.96,1.64x
+Размер модели (MB),437.9,267.8,1.64x
+Accuracy,0.8382,0.8554,1.02x
+F1 Score,0.8889,0.8998,1.01x
+Latency P50 (ms),124.91,64.47,1.94x
+Latency P95 (ms),130.34,65.87,1.98x
+Throughput (samples/sec),127.32,246.93,1.94x
